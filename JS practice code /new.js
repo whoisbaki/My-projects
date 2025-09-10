@@ -20,3 +20,10 @@ para1.textContent = `The cat's name is ${catName}.`;
 para2.textContent = `The cat's color is ${cat.color}.`;
 section.appendChild(para1);
 section.appendChild(para2);
+
+
+console.log("hello world !")
+
+let dom = document.body.childNodes[1];
+
+dom.firstChild.style.background-color = 'red';
